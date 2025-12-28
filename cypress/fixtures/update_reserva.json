@@ -1,0 +1,11 @@
+{
+    "firstname": "Luizinho ALTERADO",
+    "lastname": "LUIZ ALTERAD",
+    "totalprice": 800,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2019-08-15",
+        "checkout": "2019-08-21"
+    },
+    "additionalneeds": "Quero café"
+}

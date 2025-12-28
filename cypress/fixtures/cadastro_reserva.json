@@ -1,0 +1,11 @@
+{
+    "firstname": "Miguel",
+    "lastname": "Ferreira",
+    "totalprice": 450,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2019-08-15",
+        "checkout": "2019-08-21"
+    },
+    "additionalneeds": "Não quero café"
+}
